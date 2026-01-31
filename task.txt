@@ -1,0 +1,82 @@
+Rahim:
+
+Authentication -->
+1-login_api.php - Handle login POST, verify credentials, create session
+2-auth_check.php - Session validation middleware (include in all protected pages)
+3-logout_api.php - Destroy session, redirect to login
+4-csrf.php - CSRF token generation and validation
+5-rate_limit.php - Rate limiting for login attempts
+6-forgot_password_api.php - Generate reset token, send email
+7-reset_password_api.php - Validate token, update password
+8-admin/reports.php
+9-reception/patients.php
+
+
+
+
+Sari:
+Patient Portal APIs
+1-patient/fetch_appointments_api.php - Get patient's appointment list
+2-patient/get_available_slots_api.php - Calculate available booking times
+3-patient/book_appointment_api.php - Self-service booking
+4-patient/cancel_appointment_api.php - Cancel appointment
+5-patient/fetch_profile_api.php - Get user not patient profile data
+6-patient/update_profile_api.php - Update patient info
+
+
+Ali: 
+Admin Portal APIs
+1-admin/dashboard_stats_api.php - Calculate today's metrics (appointments, revenue, etc.)
+2-admin/generate_invoice_api.php - Create invoice for visit
+3-admin/record_payment_api.php - Record payment + cash ledger entry
+4-admin/generate_report_api.php - Export reports (PDF/Excel)
+5-admin/roles.php - role management
+6-admin/services.php - service catalog management
+7-admin/schedule.php - doctor schedule editor
+-sidebar.php admin/doctor/reception/users complete ready responsive  sidebar with collapse button to call the sidebar in every page based on his role, so that we do not repeat the code of html in every page
+
+
+
+Tarek:
+DOCTOR PORTAL 
+1-admin/add_doctor_api.php 
+2-doctor/profile.php
+3-doctor/fetch_patient_file_api.php - Get patient file details
+4-doctor/create_patient_file_api.php - Create new patient file 
+5-doctor/view_patient_file_api.php - View and search new patient file
+6-doctor/view_patient_record_api.php - view  patient file and its connected clinic record
+7-doctor/schedule_api.php 
+الباقي فيما بعد....
+
+
+
+
+Abo-7omaid:
+1-admin/users.php
+2-admin/patients.php
+3-admin/appointments.php
+4-admin/schedule.php
+5-admin/accounting.php
+6-admin/update_users_api.php
+7-admin/delete_user_api.php
+8-admin/refresh_user_api.php
+9-doctor/visit.php
+10-doctor/complete_visit_api.php
+11-doctor/create_order_api.php
+12-doctor/create_clinic_record.php
+13-reception/schedules_api.php
+14reception/add_booking_api.php
+15-reception/add-patient
+16-reception/checkin.php
+17-reception/call_schedual_api.php
+18-reception/check_patient
+19-reception/appointment.php
+20-reception/patients.php	
+21-reception/queue.php
+22-reception/dashboard-unified
+23-reception/make_bill.php
+24-reception/cancel_appointment_api.php
+25-reception/walkin_api.php
+26-reception/generate_invoice_api.php
+27-reception/payments.php
+والباقي لوما نكمل 

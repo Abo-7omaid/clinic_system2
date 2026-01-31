@@ -212,3 +212,4 @@ const App = {
 
 // Auto-init on load
 document.addEventListener("DOMContentLoaded", () => App.init());
+
